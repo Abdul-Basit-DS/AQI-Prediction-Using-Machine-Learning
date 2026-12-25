@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.joblib
+*.csv
+!results/scores.csv
+!results/error_by_range.csv
+*.docx
+*.pptx
+*.pdf
+*.zip
+*.html
+*.env
+.env*
+GitHub_Guide.txt
+~$*

@@ -1,0 +1,32 @@
+{
+  "sizes": {
+    "Train": 10163,
+    "Validation": 3163,
+    "Test": 3369
+  },
+  "counts": [
+    4638,
+    4362,
+    553,
+    491,
+    119
+  ],
+  "correlations": {
+    "CO": 0.46057145804706495,
+    "Ozone": 0.31950841292536825,
+    "NO2": 0.2917250864945935
+  },
+  "best": "Random forest",
+  "example": {
+    "AQI Value": 51.0,
+    "CO AQI Value": 1.0,
+    "Ozone AQI Value": 36.0,
+    "NO2 AQI Value": 0.0,
+    "lat": 44.7444,
+    "lng": 44.2031,
+    "Estimate": 40.88747519841269,
+    "Absolute error": 10.112524801587313
+  },
+  "gain": 53.608001049806184,
+  "higher": 7899
+}
