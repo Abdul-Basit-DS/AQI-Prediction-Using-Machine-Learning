@@ -4,7 +4,7 @@ Can three pollutant indices and coordinates estimate an unavailable overall AQI?
 
 ## Data
 
-Use [World Air Quality Index by City and Coordinates on Kaggle](https://www.kaggle.com/datasets/adityaramachandran27/world-air-quality-index-by-city-and-coordinates). The local project ZIP includes the supplied six-column CSV. If starting from GitHub, download and extract the Kaggle CSV first. Preserve the original order. The analysis used 16,695 records and these columns in order: AQI Value, CO AQI Value, Ozone AQI Value, NO2 AQI Value, lat, lng. The model excludes the first column. It calculates Peak from the other three index scores.
+Use [World Air Quality Index by City and Coordinates on Kaggle](https://www.kaggle.com/datasets/adityaramachandran27/world-air-quality-index-by-city-and-coordinates). The repository includes the supplied six-column CSV. Preserve the original order. The analysis used 16,695 records and these columns in order: AQI Value, CO AQI Value, Ozone AQI Value, NO2 AQI Value, lat, lng. The model excludes the first column. It calculates Peak from the other three index scores.
 
 ## Run on Windows
 

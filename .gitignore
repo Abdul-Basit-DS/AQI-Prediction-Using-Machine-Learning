@@ -3,6 +3,7 @@ __pycache__/
 .ipynb_checkpoints/
 *.joblib
 *.csv
+!/AQI-and-Lat-Long-of-Countries.csv
 !results/scores.csv
 !results/error_by_range.csv
 *.docx
