@@ -50,4 +50,4 @@ The forest reduced test MAE by 53.6% compared with the median. Only 36 test reco
 
 ![Error by recorded range](results/05_errors.png)
 
-The notebook saves plots, scores.csv, predictions.csv, error_by_range.csv, summary.json and aqi_model.joblib in results/. The GitHub version excludes raw data, predictions, model binaries and documents containing student IDs. Re-run the notebook to generate any missing outputs.
+The notebook saves plots, scores.csv, predictions.csv, error_by_range.csv, summary.json and aqi_model.joblib in results/. The GitHub version excludes predictions, model binaries and documents containing student IDs. Re-run the notebook to generate any missing outputs.
